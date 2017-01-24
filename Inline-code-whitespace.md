@@ -1,6 +1,1 @@
-The whitespace in this isn't visible (even though there's a lot): `           #             `
-
-There *is* whitespace in this one though (like there should be):
-```
-                #                      
-```
+I think Python comments look nicer when they start with `# ` instead of just `#`.
